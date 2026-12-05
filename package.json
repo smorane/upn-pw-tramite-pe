@@ -1,0 +1,8 @@
+{
+  "name": "gobpe-demo-informe-ampliado",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Prototipo educativo inspirado en el caso GOB.PE - Programación Web UPN",
+  "scripts": { "start": "node server.js", "check": "node --check server.js && node --check public/app.js" },
+  "dependencies": { "express": "^4.21.2", "helmet": "^8.0.0", "express-rate-limit": "^7.5.0" }
+}
